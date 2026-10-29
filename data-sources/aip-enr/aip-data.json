@@ -1,6 +1,6 @@
 {
  "source": "AIP Espana - eAIP ENAIRE (ENR 3.2 + 4.1 + 4.4) [scraper]",
- "airac": "WEF 01-OCT-26",
+ "airac": "WEF 29-OCT-26",
  "generated_from": [
   "https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_3_2_es.html",
   "https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_4_1_es.html",
@@ -129,7 +129,7 @@
   },
   "BLV": {
    "lat": 43.30419,
-   "lon": -2.92536,
+   "lon": -2.92533,
    "type": "NAVAID",
    "name": "BILBAO"
   },
@@ -1059,7 +1059,7 @@
   },
   "AMTOS": {
    "lat": 43.0,
-   "lon": -3.22111,
+   "lon": -3.22694,
    "type": "RNAV",
    "name": "AMTOS"
   },
@@ -3055,6 +3055,12 @@
    "type": "RNAV",
    "name": "ICAFU"
   },
+  "ICASO": {
+   "lat": 43.30944,
+   "lon": -2.32444,
+   "type": "RNAV",
+   "name": "ICASO"
+  },
   "ICLEF": {
    "lat": 41.96056,
    "lon": 1.76556,
@@ -3531,7 +3537,7 @@
   },
   "KUXUN": {
    "lat": 43.48528,
-   "lon": -3.32,
+   "lon": -3.31972,
    "type": "RNAV",
    "name": "KUXUN"
   },
@@ -3684,6 +3690,12 @@
    "lon": -5.35917,
    "type": "RNAV",
    "name": "LEVNO"
+  },
+  "LEZUN": {
+   "lat": 43.01667,
+   "lon": -8.59611,
+   "type": "RNAV",
+   "name": "LEZUN"
   },
   "LIFBI": {
    "lat": 27.76167,
@@ -4783,6 +4795,12 @@
    "type": "RNAV",
    "name": "OKITI"
   },
+  "OKOVO": {
+   "lat": 43.06472,
+   "lon": -8.33083,
+   "type": "RNAV",
+   "name": "OKOVO"
+  },
   "OLALE": {
    "lat": 37.63194,
    "lon": -4.58472,
@@ -5533,6 +5551,12 @@
    "type": "RNAV",
    "name": "RETEN"
   },
+  "REZAK": {
+   "lat": 43.12639,
+   "lon": -8.4925,
+   "type": "RNAV",
+   "name": "REZAK"
+  },
   "RIDAV": {
    "lat": 40.53528,
    "lon": -5.80833,
@@ -5694,6 +5718,12 @@
    "lon": -3.39111,
    "type": "RNAV",
    "name": "ROLES"
+  },
+  "ROLFI": {
+   "lat": 42.70861,
+   "lon": -8.49222,
+   "type": "RNAV",
+   "name": "ROLFI"
   },
   "ROMIL": {
    "lat": 43.47417,
@@ -7129,6 +7159,12 @@
    "type": "RNAV",
    "name": "XIMPE"
   },
+  "XIZCA": {
+   "lat": 43.655,
+   "lon": -2.82083,
+   "type": "RNAV",
+   "name": "XIZCA"
+  },
   "XOLSI": {
    "lat": 38.21778,
    "lon": -0.66167,
@@ -7194,6 +7230,12 @@
    "lon": -17.39194,
    "type": "RNAV",
    "name": "YELBE"
+  },
+  "YELTA": {
+   "lat": 42.74111,
+   "lon": -8.1975,
+   "type": "RNAV",
+   "name": "YELTA"
   },
   "YEQAY": {
    "lat": 28.26361,
@@ -7673,6 +7715,7 @@
    "category": "lower",
    "waypoints": [
     "SSN",
+    "ICASO",
     "BLV",
     "CALCE",
     "SNR",
@@ -8759,7 +8802,7 @@
     "KUREG",
     "LORES",
     "BLV",
-    "BISKA",
+    "XIZCA",
     "BADRU",
     "BELEN",
     "POSSY",
@@ -8771,6 +8814,7 @@
     "PPN",
     "PODUX",
     "BAGAS",
+    "ICASO",
     "BAPOR",
     "BADRU",
     "NENEM",
