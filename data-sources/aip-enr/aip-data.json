@@ -1,6 +1,6 @@
 {
  "source": "AIP Espana - eAIP ENAIRE (ENR 3.2 + 4.1 + 4.4) [scraper]",
- "airac": "WEF 29-OCT-26",
+ "airac": "WEF 26-NOV-26",
  "generated_from": [
   "https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_3_2_es.html",
   "https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_4_1_es.html",
@@ -398,7 +398,7 @@
    "name": "LANZAROTE"
   },
   "LTE": {
-   "lat": 28.94817,
+   "lat": 28.94819,
    "lon": -13.60133,
    "type": "NAVAID",
    "name": "LANZAROTE AEROPUERTO"
@@ -632,7 +632,7 @@
    "name": "SANTIAGO"
   },
   "STG": {
-   "lat": 42.92686,
+   "lat": 42.92689,
    "lon": -8.42539,
    "type": "NAVAID",
    "name": "SANTIAGO"
@@ -787,12 +787,6 @@
    "type": "NAVAID",
    "name": "ZARAGOZA"
   },
-  "ZZA": {
-   "lat": 41.67711,
-   "lon": -1.0585,
-   "type": "NAVAID",
-   "name": "ZARAGOZA"
-  },
   "ABOSI": {
    "lat": 39.77917,
    "lon": -1.28472,
@@ -810,6 +804,12 @@
    "lon": -7.23611,
    "type": "RNAV",
    "name": "ABUPI"
+  },
+  "ACUMI": {
+   "lat": 28.60361,
+   "lon": -13.87083,
+   "type": "RNAV",
+   "name": "ACUMI"
   },
   "ADINO": {
    "lat": 40.01778,
@@ -900,6 +900,12 @@
    "lon": -2.62694,
    "type": "RNAV",
    "name": "AGIDO"
+  },
+  "AGLIM": {
+   "lat": 41.35722,
+   "lon": 4.66667,
+   "type": "RNAV",
+   "name": "AGLIM"
   },
   "AKAMU": {
    "lat": 39.65778,
@@ -1058,7 +1064,7 @@
    "name": "AMPUR"
   },
   "AMTOS": {
-   "lat": 43.0,
+   "lat": 42.98528,
    "lon": -3.22694,
    "type": "RNAV",
    "name": "AMTOS"
@@ -1290,6 +1296,12 @@
    "lon": -1.26306,
    "type": "RNAV",
    "name": "ASTRO"
+  },
+  "ATIZA": {
+   "lat": 28.03194,
+   "lon": -15.34111,
+   "type": "RNAV",
+   "name": "ATIZA"
   },
   "ATLEN": {
    "lat": 44.50528,
@@ -1656,12 +1668,6 @@
    "lon": 1.68917,
    "type": "RNAV",
    "name": "BISES"
-  },
-  "BISKA": {
-   "lat": 43.68333,
-   "lon": -2.81389,
-   "type": "RNAV",
-   "name": "BISKA"
   },
   "BISMU": {
    "lat": 42.79667,
@@ -2623,12 +2629,6 @@
    "type": "RNAV",
    "name": "FAYTA"
   },
-  "FEBRI": {
-   "lat": 43.30972,
-   "lon": -2.27389,
-   "type": "RNAV",
-   "name": "FEBRI"
-  },
   "FEMMA": {
    "lat": 27.80222,
    "lon": -16.5275,
@@ -3552,6 +3552,12 @@
    "lon": -15.15,
    "type": "RNAV",
    "name": "LACOR"
+  },
+  "LACUN": {
+   "lat": 42.39972,
+   "lon": 3.29333,
+   "type": "RNAV",
+   "name": "LACUN"
   },
   "LADIL": {
    "lat": 28.68083,
@@ -4674,6 +4680,12 @@
    "lon": -4.98889,
    "type": "RNAV",
    "name": "NUBLO"
+  },
+  "NUCAT": {
+   "lat": 42.22083,
+   "lon": 3.3075,
+   "type": "RNAV",
+   "name": "NUCAT"
   },
   "NUDSA": {
    "lat": 40.04806,
@@ -6355,6 +6367,12 @@
    "type": "RNAV",
    "name": "TENPA"
   },
+  "TENZE": {
+   "lat": 37.10639,
+   "lon": -2.91222,
+   "type": "RNAV",
+   "name": "TENZE"
+  },
   "TERSA": {
    "lat": 40.725,
    "lon": -2.13778,
@@ -7177,6 +7195,12 @@
    "type": "RNAV",
    "name": "XONDA"
   },
+  "XORBO": {
+   "lat": 28.46556,
+   "lon": -15.80278,
+   "type": "RNAV",
+   "name": "XORBO"
+  },
   "XORNA": {
    "lat": 43.8125,
    "lon": -3.45167,
@@ -7373,9 +7397,11 @@
     "VERSO",
     "AGENA",
     "DALIN",
-    "BGR"
+    "BGR",
+    "NUCAT",
+    "LACUN"
    ],
-   "lowerFL": 95,
+   "lowerFL": 75,
    "upperFL": 660
   },
   {
@@ -8552,6 +8578,7 @@
    "waypoints": [
     "AMR",
     "ESILA",
+    "TENZE",
     "UNTOS",
     "KENCA",
     "VIBAS",
